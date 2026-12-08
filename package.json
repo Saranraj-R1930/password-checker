@@ -1,0 +1,35 @@
+{
+  "name": "secure-login-system",
+  "version": "1.0.0",
+  "description": "Secure Login System with bcrypt, Joi validation, SQLite parameterized queries, Helmet CSP, rate limiting, express-session, and optional TOTP 2FA.",
+  "main": "server.js",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node tests/security.test.js"
+  },
+  "keywords": [
+    "security",
+    "authentication",
+    "express",
+    "bcrypt",
+    "sqlite",
+    "totp",
+    "helmet",
+    "rate-limit"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.2.1",
+    "express-session": "^1.18.2",
+    "helmet": "^8.1.0",
+    "joi": "^18.0.1",
+    "qrcode": "^1.5.4"
+  }
+}
